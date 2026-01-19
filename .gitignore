@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Poetry
+poetry.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 데이터 (용량 큼)
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# 학습 출력
+output/
+checkpoints/
+*.pth
+*.pt
+
+# 로그
+*.log
+wandb/
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
